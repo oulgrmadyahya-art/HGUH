@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amélioration Linguistique - Présentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="presentation-container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="slide-counter">
+            <span id="currentSlide">1</span> / <span id="totalSlides">7</span>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" id="prevBtn" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn next-btn" id="nextBtn" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Slide 1: Titre + Statistiques -->
+        <div class="slide active" id="slide1">
+            <div class="slide-content">
+                <h1 class="main-title">
+                    <i class="fas fa-language"></i>
+                    Amélioration Linguistique
+                </h1>
+                <p class="subtitle">Stratégies et Méthodes pour un Apprentissage Efficace</p>
+                
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="75">0</div>
+                        <div class="stat-label">% d'amélioration moyenne</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="6">0</div>
+                        <div class="stat-label">mois pour atteindre B2</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="85">0</div>
+                        <div class="stat-label">% de réussite professionnelle</div>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="statsChart" width="400" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Processus d'amélioration (infographie) -->
+        <div class="slide" id="slide2">
+            <div class="slide-content">
+                <h2><i class="fas fa-route"></i> Processus d'Amélioration Linguistique</h2>
+                
+                <div class="process-infographic">
+                    <div class="process-step" data-step="1">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Évaluation Initiale</h3>
+                        <p>Test de niveau et identification des besoins</p>
+                    </div>
+                    
+                    <div class="process-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    
+                    <div class="process-step" data-step="2">
+                        <div class="step-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Objectifs SMART</h3>
+                        <p>Définition d'objectifs spécifiques et mesurables</p>
+                    </div>
+                    
+                    <div class="process-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    
+                    <div class="process-step" data-step="3">
+                        <div class="step-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Méthodes d'Apprentissage</h3>
+                        <p>Application de techniques adaptées</p>
+                    </div>
+                    
+                    <div class="process-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    
+                    <div class="process-step" data-step="4">
+                        <div class="step-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Suivi & Évaluation</h3>
+                        <p>Mesure des progrès et ajustements</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Outils d'évaluation et objectifs SMART -->
+        <div class="slide" id="slide3">
+            <div class="slide-content">
+                <h2><i class="fas fa-tools"></i> Outils d'Évaluation et Objectifs SMART</h2>
+                
+                <div class="evaluation-section">
+                    <div class="tools-list">
+                        <h3>Outils d'Évaluation</h3>
+                        <div class="tool-item">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Tests de placement (CECRL)</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-microphone"></i>
+                            <span>Évaluation orale</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-pen-fancy"></i>
+                            <span>Production écrite</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-headphones"></i>
+                            <span>Compréhension auditive</span>
+                        </div>
+                    </div>
+                    
+                    <div class="smart-objectives">
+                        <h3>Objectifs SMART</h3>
+                        <div class="smart-grid">
+                            <div class="smart-item" data-letter="S">
+                                <div class="smart-letter">S</div>
+                                <div class="smart-content">
+                                    <strong>Spécifique</strong>
+                                    <p>Améliorer la compréhension orale</p>
+                                </div>
+                            </div>
+                            <div class="smart-item" data-letter="M">
+                                <div class="smart-letter">M</div>
+                                <div class="smart-content">
+                                    <strong>Mesurable</strong>
+                                    <p>Augmenter de 20% le score TOEIC</p>
+                                </div>
+                            </div>
+                            <div class="smart-item" data-letter="A">
+                                <div class="smart-letter">A</div>
+                                <div class="smart-content">
+                                    <strong>Atteignable</strong>
+                                    <p>Adapté au niveau actuel</p>
+                                </div>
+                            </div>
+                            <div class="smart-item" data-letter="R">
+                                <div class="smart-letter">R</div>
+                                <div class="smart-content">
+                                    <strong>Réaliste</strong>
+                                    <p>Cohérent avec les objectifs professionnels</p>
+                                </div>
+                            </div>
+                            <div class="smart-item" data-letter="T">
+                                <div class="smart-letter">T</div>
+                                <div class="smart-content">
+                                    <strong>Temporel</strong>
+                                    <p>À atteindre en 3 mois</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Méthodes d'apprentissage (tableau comparatif) -->
+        <div class="slide" id="slide4">
+            <div class="slide-content">
+                <h2><i class="fas fa-graduation-cap"></i> Méthodes d'Apprentissage</h2>
+                
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Méthode</th>
+                                <th>Avantages</th>
+                                <th>Inconvénients</th>
+                                <th>Efficacité</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Immersion</strong></td>
+                                <td>
+                                    • Apprentissage naturel<br>
+                                    • Contexte réel<br>
+                                    • Motivation élevée
+                                </td>
+                                <td>
+                                    • Coût élevé<br>
+                                    • Stress initial<br>
+                                    • Accès limité
+                                </td>
+                                <td><div class="rating" data-rating="5"></div></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cours particuliers</strong></td>
+                                <td>
+                                    • Personnalisé<br>
+                                    • Flexibilité<br>
+                                    • Feedback immédiat
+                                </td>
+                                <td>
+                                    • Prix élevé<br>
+                                    • Dépendance au professeur<br>
+                                    • Planning contraignant
+                                </td>
+                                <td><div class="rating" data-rating="4"></div></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Applications mobiles</strong></td>
+                                <td>
+                                    • Accessibilité<br>
+                                    • Gamification<br>
+                                    • Prix abordable
+                                </td>
+                                <td>
+                                    • Interaction limitée<br>
+                                    • Progression standardisée<br>
+                                    • Manque de contexte
+                                </td>
+                                <td><div class="rating" data-rating="3"></div></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Méthode mixte</strong></td>
+                                <td>
+                                    • Approche complète<br>
+                                    • Flexibilité<br>
+                                    • Optimisation des coûts
+                                </td>
+                                <td>
+                                    • Coordination nécessaire<br>
+                                    • Gestion du temps<br>
+                                    • Choix des outils
+                                </td>
+                                <td><div class="rating" data-rating="5"></div></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="recommendation-box">
+                    <h3><i class="fas fa-lightbulb"></i> Recommandation</h3>
+                    <p>L'approche <strong>mixte</strong> combinant plusieurs méthodes offre le meilleur rapport efficacité/coût pour la plupart des apprenants.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Intégration professionnelle (études de cas) -->
+        <div class="slide" id="slide5">
+            <div class="slide-content">
+                <h2><i class="fas fa-briefcase"></i> Intégration Professionnelle</h2>
+                
+                <div class="case-studies">
+                    <div class="case-study">
+                        <div class="case-header">
+                            <i class="fas fa-user-tie"></i>
+                            <h3>Cas 1: Manager International</h3>
+                        </div>
+                        <div class="case-content">
+                            <p><strong>Profil:</strong> Cadre français, niveau B1 anglais</p>
+                            <p><strong>Objectif:</strong> Diriger une équipe multiculturelle</p>
+                            <p><strong>Méthode:</strong> Coaching + immersion virtuelle</p>
+                            <p><strong>Résultat:</strong> Niveau C1 atteint en 8 mois</p>
+                            <div class="impact-metrics">
+                                <span class="metric">+35% efficacité réunions</span>
+                                <span class="metric">+50% confiance en soi</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-study">
+                        <div class="case-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Cas 2: Développeur Tech</h3>
+                        </div>
+                        <div class="case-content">
+                            <p><strong>Profil:</strong> Ingénieur, niveau A2 anglais</p>
+                            <p><strong>Objectif:</strong> Participer à des projets internationaux</p>
+                            <p><strong>Méthode:</strong> Formation technique spécialisée</p>
+                            <p><strong>Résultat:</strong> Niveau B2 en 6 mois</p>
+                            <div class="impact-metrics">
+                                <span class="metric">+40% opportunités projets</span>
+                                <span class="metric">+25% salaire</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-study">
+                        <div class="case-header">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Cas 3: Commercial Export</h3>
+                        </div>
+                        <div class="case-content">
+                            <p><strong>Profil:</strong> Commercial, niveau B1 allemand</p>
+                            <p><strong>Objectif:</strong> Négocier avec clients germanophones</p>
+                            <p><strong>Méthode:</strong> Jeux de rôle + immersion</p>
+                            <p><strong>Résultat:</strong> Niveau B2+ en 5 mois</p>
+                            <div class="impact-metrics">
+                                <span class="metric">+60% chiffre d'affaires</span>
+                                <span class="metric">+45% satisfaction client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials">
+                    <div class="testimonial">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"L'amélioration de mon anglais a complètement transformé ma carrière."</p>
+                        <cite>- Sophie M., Manager</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Plan d'action type + ressources -->
+        <div class="slide" id="slide6">
+            <div class="slide-content">
+                <h2><i class="fas fa-map-marked-alt"></i> Plan d'Action Type</h2>
+                
+                <div class="action-plan">
+                    <div class="timeline">
+                        <div class="timeline-item" data-week="1-2">
+                            <div class="timeline-marker">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h3>Semaines 1-2: Diagnostic</h3>
+                                <ul>
+                                    <li>Test de niveau complet</li>
+                                    <li>Analyse des besoins professionnels</li>
+                                    <li>Définition des objectifs SMART</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item" data-week="3-8">
+                            <div class="timeline-marker">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h3>Semaines 3-8: Apprentissage Intensif</h3>
+                                <ul>
+                                    <li>2h/jour d'apprentissage structuré</li>
+                                    <li>Sessions de conversation 2x/semaine</li>
+                                    <li>Immersion média (films, podcasts)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item" data-week="9-12">
+                            <div class="timeline-marker">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h3>Semaines 9-12: Consolidation</h3>
+                                <ul>
+                                    <li>Application en contexte professionnel</li>
+                                    <li>Évaluation des progrès</li>
+                                    <li>Ajustement du plan</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resources-section">
+                    <h3><i class="fas fa-toolbox"></i> Ressources Recommandées</h3>
+                    <div class="resources-grid">
+                        <div class="resource-category">
+                            <h4>Applications</h4>
+                            <ul>
+                                <li>Duolingo Pro</li>
+                                <li>Babbel Business</li>
+                                <li>Busuu Premium</li>
+                            </ul>
+                        </div>
+                        <div class="resource-category">
+                            <h4>Plateformes</h4>
+                            <ul>
+                                <li>iTalki (cours particuliers)</li>
+                                <li>Preply (professeurs)</li>
+                                <li>Cambly (conversation)</li>
+                            </ul>
+                        </div>
+                        <div class="resource-category">
+                            <h4>Certification</h4>
+                            <ul>
+                                <li>TOEIC (anglais professionnel)</li>
+                                <li>DELE (espagnol)</li>
+                                <li>DELF/DALF (français)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Conclusion -->
+        <div class="slide" id="slide7">
+            <div class="slide-content conclusion">
+                <h2><i class="fas fa-flag-checkered"></i> Conclusion</h2>
+                
+                <div class="key-points">
+                    <h3>Points Clés à Retenir</h3>
+                    <div class="points-grid">
+                        <div class="point-item">
+                            <i class="fas fa-bullseye"></i>
+                            <p>Définir des <strong>objectifs SMART</strong> clairs</p>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <p>Adopter une <strong>approche mixte</strong></p>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-clock"></i>
+                            <p>Maintenir une <strong>pratique régulière</strong></p>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <p>Mesurer et <strong>ajuster</strong> régulièrement</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="success-formula">
+                    <h3>Formule du Succès</h3>
+                    <div class="formula">
+                        <span class="formula-element">Motivation</span>
+                        <span class="formula-operator">+</span>
+                        <span class="formula-element">Méthode Adaptée</span>
+                        <span class="formula-operator">+</span>
+                        <span class="formula-element">Pratique Régulière</span>
+                        <span class="formula-operator">=</span>
+                        <span class="formula-result">Succès Linguistique</span>
+                    </div>
+                </div>
+                
+                <div class="cta-section">
+                    <h3>Passez à l'Action !</h3>
+                    <div class="cta-buttons">
+                        <button class="cta-btn primary">
+                            <i class="fas fa-rocket"></i>
+                            Commencer Maintenant
+                        </button>
+                        <button class="cta-btn secondary">
+                            <i class="fas fa-calendar"></i>
+                            Planifier une Consultation
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> contact@amelioration-linguistique.com</p>
+                    <p><i class="fas fa-globe"></i> www.amelioration-linguistique.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
