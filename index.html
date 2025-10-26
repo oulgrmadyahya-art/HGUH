@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processus d'Amélioration Linguistique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation -->
+        <nav class="slide-nav">
+            <button class="nav-btn prev-btn" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <span class="slide-counter">
+                <span id="current-slide">1</span> / 7
+            </span>
+            <button class="nav-btn next-btn" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </nav>
+
+        <!-- Slide indicators -->
+        <div class="slide-indicators">
+            <span class="indicator active" onclick="goToSlide(1)"></span>
+            <span class="indicator" onclick="goToSlide(2)"></span>
+            <span class="indicator" onclick="goToSlide(3)"></span>
+            <span class="indicator" onclick="goToSlide(4)"></span>
+            <span class="indicator" onclick="goToSlide(5)"></span>
+            <span class="indicator" onclick="goToSlide(6)"></span>
+            <span class="indicator" onclick="goToSlide(7)"></span>
+        </div>
+
+        <!-- Slides -->
+        <div class="slides-wrapper">
+            <!-- Slide 1: Titre + Statistiques -->
+            <div class="slide active" id="slide-1">
+                <div class="slide-content">
+                    <h1 class="main-title">Processus d'Amélioration Linguistique</h1>
+                    <p class="subtitle">Stratégies et méthodes pour développer ses compétences linguistiques</p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number">85%</div>
+                            <div class="stat-label">des employeurs valorisent le multilinguisme</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">300h</div>
+                            <div class="stat-label">temps moyen pour atteindre un niveau B2</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">+25%</div>
+                            <div class="stat-label">d'augmentation salariale moyenne</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">67%</div>
+                            <div class="stat-label">des cadres parlent au moins 2 langues</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Processus d'amélioration (infographie) -->
+            <div class="slide" id="slide-2">
+                <div class="slide-content">
+                    <h2>Processus d'Amélioration Linguistique</h2>
+                    
+                    <div class="process-diagram">
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>1. Évaluation initiale</h3>
+                            <p>Déterminer le niveau actuel et identifier les lacunes</p>
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            <h3>2. Définition d'objectifs</h3>
+                            <p>Établir des objectifs SMART et un plan personnalisé</p>
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>3. Apprentissage actif</h3>
+                            <p>Mise en pratique avec méthodes diversifiées</p>
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>4. Suivi et ajustement</h3>
+                            <p>Évaluation continue et adaptation du parcours</p>
+                        </div>
+                    </div>
+
+                    <div class="cycle-indicator">
+                        <p><i class="fas fa-sync-alt"></i> Processus itératif et continu</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Outils d'évaluation et objectifs SMART -->
+            <div class="slide" id="slide-3">
+                <div class="slide-content">
+                    <h2>Outils d'Évaluation et Objectifs SMART</h2>
+                    
+                    <div class="two-column-layout">
+                        <div class="evaluation-tools">
+                            <h3><i class="fas fa-tools"></i> Outils d'Évaluation</h3>
+                            <div class="tool-list">
+                                <div class="tool-item">
+                                    <strong>Tests standardisés</strong>
+                                    <p>TOEIC, TOEFL, IELTS, DELE, DELF/DALF</p>
+                                </div>
+                                <div class="tool-item">
+                                    <strong>Plateformes numériques</strong>
+                                    <p>Duolingo, Babbel, Cambridge Assessment</p>
+                                </div>
+                                <div class="tool-item">
+                                    <strong>Auto-évaluation</strong>
+                                    <p>Cadre Européen (A1-C2), Portfolio linguistique</p>
+                                </div>
+                                <div class="tool-item">
+                                    <strong>Évaluation pratique</strong>
+                                    <p>Simulations, mises en situation réelles</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="smart-objectives">
+                            <h3><i class="fas fa-bullseye"></i> Objectifs SMART</h3>
+                            <div class="smart-framework">
+                                <div class="smart-item">
+                                    <div class="smart-letter">S</div>
+                                    <div class="smart-content">
+                                        <strong>Spécifique</strong>
+                                        <p>Obtenir le niveau B2 en anglais</p>
+                                    </div>
+                                </div>
+                                <div class="smart-item">
+                                    <div class="smart-letter">M</div>
+                                    <div class="smart-content">
+                                        <strong>Mesurable</strong>
+                                        <p>Score TOEIC ≥ 785 points</p>
+                                    </div>
+                                </div>
+                                <div class="smart-item">
+                                    <div class="smart-letter">A</div>
+                                    <div class="smart-content">
+                                        <strong>Atteignable</strong>
+                                        <p>Progression réaliste depuis le niveau actuel</p>
+                                    </div>
+                                </div>
+                                <div class="smart-item">
+                                    <div class="smart-letter">R</div>
+                                    <div class="smart-content">
+                                        <strong>Réaliste</strong>
+                                        <p>Aligné avec les objectifs professionnels</p>
+                                    </div>
+                                </div>
+                                <div class="smart-item">
+                                    <div class="smart-letter">T</div>
+                                    <div class="smart-content">
+                                        <strong>Temporel</strong>
+                                        <p>Dans les 12 prochains mois</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Méthodes d'apprentissage (tableau comparatif) -->
+            <div class="slide" id="slide-4">
+                <div class="slide-content">
+                    <h2>Méthodes d'Apprentissage - Comparatif</h2>
+                    
+                    <div class="comparison-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Méthode</th>
+                                    <th>Avantages</th>
+                                    <th>Inconvénients</th>
+                                    <th>Efficacité</th>
+                                    <th>Coût</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Cours en présentiel</strong></td>
+                                    <td>
+                                        • Interaction directe<br>
+                                        • Feedback immédiat<br>
+                                        • Motivation collective
+                                    </td>
+                                    <td>
+                                        • Horaires fixes<br>
+                                        • Déplacements<br>
+                                        • Rythme imposé
+                                    </td>
+                                    <td><div class="rating">★★★★☆</div></td>
+                                    <td><div class="cost high">Élevé</div></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>E-learning</strong></td>
+                                    <td>
+                                        • Flexibilité horaire<br>
+                                        • Rythme personnalisé<br>
+                                        • Accès 24/7
+                                    </td>
+                                    <td>
+                                        • Moins d'interaction<br>
+                                        • Autodiscipline requise<br>
+                                        • Isolement
+                                    </td>
+                                    <td><div class="rating">★★★☆☆</div></td>
+                                    <td><div class="cost medium">Modéré</div></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Immersion</strong></td>
+                                    <td>
+                                        • Apprentissage naturel<br>
+                                        • Progression rapide<br>
+                                        • Contexte culturel
+                                    </td>
+                                    <td>
+                                        • Coût élevé<br>
+                                        • Disponibilité requise<br>
+                                        • Stress initial
+                                    </td>
+                                    <td><div class="rating">★★★★★</div></td>
+                                    <td><div class="cost high">Très élevé</div></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Blended Learning</strong></td>
+                                    <td>
+                                        • Combinaison optimale<br>
+                                        • Flexibilité + interaction<br>
+                                        • Personnalisation
+                                    </td>
+                                    <td>
+                                        • Complexité organisation<br>
+                                        • Coût modéré<br>
+                                        • Outils multiples
+                                    </td>
+                                    <td><div class="rating">★★★★☆</div></td>
+                                    <td><div class="cost medium">Modéré</div></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Applications mobiles</strong></td>
+                                    <td>
+                                        • Accessibilité<br>
+                                        • Gamification<br>
+                                        • Micro-learning
+                                    </td>
+                                    <td>
+                                        • Apprentissage superficiel<br>
+                                        • Pas de conversation<br>
+                                        • Distractions
+                                    </td>
+                                    <td><div class="rating">★★☆☆☆</div></td>
+                                    <td><div class="cost low">Faible</div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Intégration professionnelle (études de cas) -->
+            <div class="slide" id="slide-5">
+                <div class="slide-content">
+                    <h2>Intégration Professionnelle - Études de Cas</h2>
+                    
+                    <div class="case-studies">
+                        <div class="case-study">
+                            <div class="case-header">
+                                <div class="case-icon finance">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3>Secteur Financier - Marie, 32 ans</h3>
+                            </div>
+                            <div class="case-content">
+                                <div class="case-details">
+                                    <p><strong>Situation :</strong> Analyste financière, niveau B1 en anglais</p>
+                                    <p><strong>Objectif :</strong> Promotion vers un poste international</p>
+                                    <p><strong>Méthode :</strong> Cours du soir + certifications TOEIC</p>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Durée</span>
+                                        <span class="result-value">8 mois</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Score final</span>
+                                        <span class="result-value">820/990</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Résultat</span>
+                                        <span class="result-value">Promotion obtenue</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="case-study">
+                            <div class="case-header">
+                                <div class="case-icon tech">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <h3>Secteur IT - Thomas, 28 ans</h3>
+                            </div>
+                            <div class="case-content">
+                                <div class="case-details">
+                                    <p><strong>Situation :</strong> Développeur, débutant en espagnol</p>
+                                    <p><strong>Objectif :</strong> Collaboration avec équipes hispaniques</p>
+                                    <p><strong>Méthode :</strong> Immersion virtuelle + tandem linguistique</p>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Durée</span>
+                                        <span class="result-value">6 mois</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Niveau atteint</span>
+                                        <span class="result-value">B1+</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Résultat</span>
+                                        <span class="result-value">Chef de projet international</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="case-study">
+                            <div class="case-header">
+                                <div class="case-icon marketing">
+                                    <i class="fas fa-bullhorn"></i>
+                                </div>
+                                <h3>Marketing - Sophie, 35 ans</h3>
+                            </div>
+                            <div class="case-content">
+                                <div class="case-details">
+                                    <p><strong>Situation :</strong> Responsable marketing, allemand scolaire</p>
+                                    <p><strong>Objectif :</strong> Expansion sur le marché germanophone</p>
+                                    <p><strong>Méthode :</strong> Formation intensive + stage en Allemagne</p>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Durée</span>
+                                        <span class="result-value">12 mois</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Niveau atteint</span>
+                                        <span class="result-value">B2</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Résultat</span>
+                                        <span class="result-value">+30% CA marché DACH</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="key-insights">
+                        <h4><i class="fas fa-lightbulb"></i> Points Clés</h4>
+                        <ul>
+                            <li>L'alignement objectifs professionnels/apprentissage est crucial</li>
+                            <li>La motivation intrinsèque accélère la progression</li>
+                            <li>La pratique en contexte réel maximise l'efficacité</li>
+                            <li>Le soutien de l'entreprise facilite le succès</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Plan d'action type + ressources -->
+            <div class="slide" id="slide-6">
+                <div class="slide-content">
+                    <h2>Plan d'Action Type et Ressources</h2>
+                    
+                    <div class="action-plan-layout">
+                        <div class="action-plan">
+                            <h3><i class="fas fa-calendar-alt"></i> Plan d'Action sur 6 Mois</h3>
+                            
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">M1</div>
+                                    <div class="timeline-content">
+                                        <strong>Évaluation et planification</strong>
+                                        <ul>
+                                            <li>Test de niveau initial</li>
+                                            <li>Définition objectifs SMART</li>
+                                            <li>Choix méthodes et outils</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">M2-3</div>
+                                    <div class="timeline-content">
+                                        <strong>Phase d'apprentissage intensif</strong>
+                                        <ul>
+                                            <li>15h/semaine d'apprentissage</li>
+                                            <li>Focus grammaire et vocabulaire</li>
+                                            <li>Première évaluation intermédiaire</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">M4-5</div>
+                                    <div class="timeline-content">
+                                        <strong>Pratique et application</strong>
+                                        <ul>
+                                            <li>Conversations régulières</li>
+                                            <li>Mise en situation professionnelle</li>
+                                            <li>Ajustements méthodes</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">M6</div>
+                                    <div class="timeline-content">
+                                        <strong>Consolidation et certification</strong>
+                                        <ul>
+                                            <li>Préparation certification</li>
+                                            <li>Évaluation finale</li>
+                                            <li>Plan de maintien</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resources">
+                            <h3><i class="fas fa-book-open"></i> Ressources Recommandées</h3>
+                            
+                            <div class="resource-categories">
+                                <div class="resource-category">
+                                    <h4>Plateformes d'apprentissage</h4>
+                                    <ul>
+                                        <li><strong>Babbel</strong> - Cours structurés</li>
+                                        <li><strong>Duolingo</strong> - Gamification</li>
+                                        <li><strong>Busuu</strong> - Communauté native</li>
+                                        <li><strong>Lingoda</strong> - Cours en ligne avec prof</li>
+                                    </ul>
+                                </div>
+
+                                <div class="resource-category">
+                                    <h4>Certification</h4>
+                                    <ul>
+                                        <li><strong>TOEIC/TOEFL</strong> - Anglais professionnel</li>
+                                        <li><strong>DELE/SIELE</strong> - Espagnol</li>
+                                        <li><strong>DELF/DALF</strong> - Français</li>
+                                        <li><strong>Goethe Institut</strong> - Allemand</li>
+                                    </ul>
+                                </div>
+
+                                <div class="resource-category">
+                                    <h4>Pratique conversationnelle</h4>
+                                    <ul>
+                                        <li><strong>HelloTalk</strong> - Échange linguistique</li>
+                                        <li><strong>Italki</strong> - Professeurs natifs</li>
+                                        <li><strong>Conversation Exchange</strong> - Tandem</li>
+                                        <li><strong>Meetup</strong> - Groupes locaux</li>
+                                    </ul>
+                                </div>
+
+                                <div class="resource-category">
+                                    <h4>Outils complémentaires</h4>
+                                    <ul>
+                                        <li><strong>Anki</strong> - Flashcards</li>
+                                        <li><strong>Grammarly</strong> - Correction</li>
+                                        <li><strong>Conjuguemos</strong> - Conjugaisons</li>
+                                        <li><strong>Speechling</strong> - Prononciation</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Conclusion -->
+            <div class="slide" id="slide-7">
+                <div class="slide-content">
+                    <h2>Conclusion</h2>
+                    
+                    <div class="conclusion-content">
+                        <div class="key-takeaways">
+                            <h3><i class="fas fa-key"></i> Points Clés à Retenir</h3>
+                            
+                            <div class="takeaway-grid">
+                                <div class="takeaway-item">
+                                    <div class="takeaway-icon">
+                                        <i class="fas fa-route"></i>
+                                    </div>
+                                    <h4>Processus structuré</h4>
+                                    <p>L'amélioration linguistique suit un processus méthodique : évaluation, planification, apprentissage, suivi</p>
+                                </div>
+
+                                <div class="takeaway-item">
+                                    <div class="takeaway-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h4>Approche personnalisée</h4>
+                                    <p>Chaque apprenant est unique : adaptez les méthodes à vos besoins, contraintes et objectifs</p>
+                                </div>
+
+                                <div class="takeaway-item">
+                                    <div class="takeaway-icon">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <h4>Objectifs SMART</h4>
+                                    <p>Des objectifs spécifiques, mesurables et temporels garantissent une progression efficace</p>
+                                </div>
+
+                                <div class="takeaway-item">
+                                    <div class="takeaway-icon">
+                                        <i class="fas fa-sync-alt"></i>
+                                    </div>
+                                    <h4>Amélioration continue</h4>
+                                    <p>L'apprentissage linguistique est un processus continu qui nécessite régularité et persévérance</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="success-factors">
+                            <h3><i class="fas fa-trophy"></i> Facteurs de Succès</h3>
+                            <div class="success-list">
+                                <div class="success-factor">
+                                    <i class="fas fa-heart"></i>
+                                    <span><strong>Motivation intrinsèque :</strong> Lier l'apprentissage à ses objectifs personnels et professionnels</span>
+                                </div>
+                                <div class="success-factor">
+                                    <i class="fas fa-clock"></i>
+                                    <span><strong>Régularité :</strong> Pratique quotidienne même courte plutôt qu'intensive ponctuelle</span>
+                                </div>
+                                <div class="success-factor">
+                                    <i class="fas fa-comments"></i>
+                                    <span><strong>Immersion :</strong> Créer des opportunités de pratique en contexte réel</span>
+                                </div>
+                                <div class="success-factor">
+                                    <i class="fas fa-search"></i>
+                                    <span><strong>Suivi rigoureux :</strong> Évaluer régulièrement ses progrès et ajuster sa stratégie</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="call-to-action">
+                            <h3>Prêt à commencer votre parcours d'amélioration linguistique ?</h3>
+                            <p>Commencez dès aujourd'hui par évaluer votre niveau actuel et définir vos objectifs SMART !</p>
+                            <div class="cta-buttons">
+                                <button class="cta-primary">Évaluer mon niveau</button>
+                                <button class="cta-secondary">Télécharger le guide</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
